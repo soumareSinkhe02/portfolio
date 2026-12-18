@@ -1,1 +1,30 @@
-img { max-width: 100%; width: 250px; height: auto;}
+body {
+    background-color: #111827;
+    color: #F3F4F6;
+    font-family: Verdana, sans-serif;
+}
+
+img {
+    max-width: 100%;
+    width: 250px;
+    height: auto;
+    border-radius: 50%;
+}
+
+header {
+    text-align: center;
+}
+
+main {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+h1, h2 {
+    color: #94A3B8;
+}
+
+section {
+    margin: 2rem 0;
+}
